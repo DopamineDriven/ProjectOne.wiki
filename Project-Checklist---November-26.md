@@ -27,9 +27,13 @@ Lighthearted but educational and meaningful distraction app
 5 Components
 
 Quiz + Results - Andrew
+
 Horoscope API - Ange
+
 Personality API - Nathan
+
 Celebrity or Cartoon API - Crystal 
+
 Crowdsource API - Liz 
 
 Index.html - quiz page
@@ -48,5 +52,7 @@ https://www.truity.com/form/personality-test-api
 # Task Breakdown
 ## For Tuesday Dec 3
 1. Read the doc and ensure that the API spits back the data we are actually interested in (use postman / console.log AJAX calls to check API functionality). Be able to parse the response object. 
+
 2. Develop a User Story
+
 3. Pseudocode your API functionality
